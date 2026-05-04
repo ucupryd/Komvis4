@@ -1,0 +1,4 @@
+opencv-contrib-python>=4.8.0
+numpy>=1.23
+matplotlib>=3.7
+PyQt5>=5.15
